@@ -1,0 +1,13 @@
+---
+title: Marketing Analytics
+description: "Customer survey analysis, B2B acquisition, e-commerce behavior and website performance."
+listing:
+  contents: listings
+  type: grid
+  categories: true
+  fields: [image, title, description]
+---
+
+I used Tableau to compare sales channels, R to look at customer feedback and BigQuery to see how shoppers interact with a store.
+
+[View the service presentation](presentation.qmd) · [Explore website traffic](traffic.qmd)

@@ -1,0 +1,30 @@
+---
+title: "Where should Meridian spend its next marketing dollar?"
+categories: [Tableau, B2B]
+description: "Comparing deal volume, win rate and customer acquisition cost at Meridian CloudOps."
+image: ../images/pipeline.png
+---
+
+[Marketing Analytics](../marketing-analytics.qmd) / Tableau · Pipeline analysis
+
+## The budget decision
+
+Outbound sales generated the most deals in the Meridian CloudOps case. Partner referrals had the highest win rate. I’d protect outbound’s reach while testing whether referrals can bring in more customers at a similar cost.
+
+[Open my interactive Tableau dashboard ↗](https://public.tableau.com/views/MeridianCloudOps_17779554299050/PipelineAnalyticsDashboard?:showVizHome=no){.btn .btn-primary}
+
+::: {.vizpreview}
+![](../images/pipeline.png){fig-alt="Meridian CloudOps pipeline analytics in Tableau, with channel, product and risk charts"}
+:::
+
+## Why I’d revisit paid digital
+
+In my analysis, the paid digital channel had an **11.6% win rate** and an **average acquisition cost of $6,257**. A high number of deals can look good in a pipeline report while still being expensive to close.
+
+I’d split paid campaigns by product tier before reducing the budget. The paid Enterprise sales cycle was 78 days, compared with 124 days for Enterprise Plus. Comparing both on a short deadline could make the longer cycle look worse than it is.
+
+## How I’d make the call
+
+I’d compare groups of deals opened in the same period, allow time for each tier to close, and check acquisition cost against annual contract value. If referrals keep their lead as volume grows, I’d move another portion of the budget there. These are recommendations from the case, not results from a budget change.
+
+[Next: Shopping behavior in BigQuery →](store.qmd)

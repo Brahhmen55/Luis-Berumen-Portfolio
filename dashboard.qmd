@@ -1,0 +1,111 @@
+---
+title: "Case 31 | Member Experience"
+format:
+  dashboard:
+    theme: flatly
+    scrolling: true
+    nav-buttons: [home]
+---
+
+
+```{r}
+#| include: false
+ratings <- read.csv("data/ratings.csv")
+service <- read.csv("data/service.csv")
+hq <- read.csv("data/groups.csv")
+service_means <- service$mean
+employee_mean <- mean(service_means)
+counts <- ratings$n[1:5]
+positive_pct <- 100 * sum(counts[1:2]) / sum(counts)
+stopifnot(sum(ratings$n)==128, sum(counts)==121, sum(hq$n)==128)
+# A shared plotting function keeps the three charts consistent.
+plot_bars <- function(values, labels, limit, axis_title, digits = 2) {
+  par(mar = c(5, 10, 1, 2), bg = "white", fg = "#080808")
+  y <- barplot(rev(values), names.arg = rev(labels), horiz = TRUE,
+               las = 1, col = "#af3121", border = NA,
+               xlim = c(0, limit), xlab = axis_title, cex.names = .85)
+  text(rev(values), y, labels = format(round(rev(values), digits), nsmall = digits),
+       pos = 4, cex = .9)
+}
+```
+
+## Row
+
+::: {.valuebox icon="people" color="primary"}
+Survey respondents
+
+`r sum(ratings$n)`
+:::
+
+::: {.valuebox icon="person-check" color="info"}
+Employee service / 5
+
+`r sprintf("%.2f", employee_mean)`
+:::
+
+::: {.valuebox icon="hand-thumbs-up" color="success"}
+Excellent or good
+
+`r sprintf("%.1f%%", positive_pct)`
+:::
+
+## Row
+
+::: {.card title="Service strengths and improvement areas"}
+```{r}
+#| echo: false
+#| fig-width: 8
+#| fig-height: 4
+#| dev: svg
+plot_bars(service_means, c("Courtesy", "Helpfulness", "Professionalism", "Availability"), 5, "Mean agreement (1 = strongly disagree; 5 = strongly agree)")
+```
+
+Courtesy leads the four employee measures. Professionalism and availability are tied for the lowest average, although both exceed 4 out of 5. Each item has 128 valid responses.
+:::
+
+::: {.card title="Overall credit union experience"}
+```{r}
+#| echo: false
+#| fig-width: 8
+#| fig-height: 4
+#| dev: svg
+plot_bars(as.numeric(counts), c("Excellent", "Good", "Average", "Poor", "Very poor"), 85, "Respondents with a valid overall rating (n = 121)", 0)
+```
+
+102 of 121 valid ratings are excellent or good (**84.3%**). Seven of the 128 records have missing overall ratings and are excluded from this percentage.
+:::
+
+## Row
+
+::: {.card title="Employee service by headquarters response"}
+```{r}
+#| echo: false
+#| fig-width: 8
+#| fig-height: 4
+#| dev: svg
+group_means <- hq$mean
+plot_bars(group_means, c("Headquarters: yes (n = 57)", "Headquarters: no (n = 71)"), 5, "Mean employee service composite (1-5)")
+```
+
+The descriptive gap is **0.14 points** on a five-point scale. This comparison does not establish a statistically significant difference or a causal effect.
+:::
+
+::: {.card title="What should managers do next?"}
+1. **Maintain courteous, helpful service.** These are the highest rated employee attributes.
+2. **Investigate availability and professionalism.** Use follow-up interviews to identify specific friction before changing staffing or training.
+3. **Listen to less satisfied members.** Nineteen valid respondents rated the credit union average or worse; understand their experiences before prioritizing fixes.
+
+These are recommendations to investigate, not proven causes of satisfaction.
+:::
+
+## Row
+
+::: {.card title="Data notes and reproducibility"}
+**Source:** [Jae Jung's Case 31 repository](https://github.com/jaejungca/case31), `Case 31 Data_efcu_Prepped.sav` (128 rows, 54 variables). Educational case data; no claim of current market representativeness.
+
+**Definitions:** Employee service is `at_emp`, verified against the mean of `q3`-`q6` for all 128 records. These items use 1 = strongly disagree to 5 = strongly agree. Headquarters is `q38` (1 = yes; 2 = no). Overall rating uses original `q37` codes (1 = excellent; 5 = very poor); missing values are excluded.
+
+**Method:** Unweighted descriptive statistics; available valid responses are used for each measure. This dashboard does not test significance or generalize beyond the supplied sample. The charts use a common 0-5 baseline for the 1-5 service scores.
+
+[Return to portfolio](index.qmd) · [Original data](https://github.com/jaejungca/case31)
+:::

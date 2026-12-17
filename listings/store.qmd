@@ -1,0 +1,27 @@
+---
+title: "Which shopping actions reach the most users?"
+categories: [BigQuery, E-commerce]
+image: ../images/store.svg
+description: "What December event counts can tell a merchandising team about product discovery."
+---
+
+I used Google's public GA4 e-commerce sample in BigQuery to compare shopping actions in December 2020. I counted each user approximately once per event type so repeated views wouldn't dominate the comparison.
+
+```{r}
+#| fig-alt: "About 38,659 users saw a promotion, 22,931 viewed an item, 7,426 selected an item and 7,109 added an item to a cart."
+#| fig-height: 3.4
+x <- tail(read.csv("../data/events.csv"), 4)
+par(mar=c(4,9,1,1),bg="transparent")
+bars <- barplot(rev(x$users), horiz=TRUE, names.arg=c("Add to cart","Select item","View item","View promotion"), las=1, col="#d41414",border=NA,xlim=c(0,48000),xlab="Estimated users")
+text(rev(x$users),bars,format(rev(x$users),big.mark=","),pos=4)
+```
+
+## What I'd tell the merchandising team
+
+About **22,931** users viewed a product and **7,109** added something to a cart. I wouldn't call that a conversion rate. These totals don't tell me if the same person viewed and added the same item in that order.
+
+I'd check that sequence by session and item before changing a product page. If people view a product but rarely add it, I'd test putting shipping costs next to the price and compare cart additions per eligible session.
+
+[BigQuery SQL](../data/events.sql) · [Nine highest user counts](../data/events.csv)
+
+These are sample store events, separate from traffic to this portfolio.

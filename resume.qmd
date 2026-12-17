@@ -1,0 +1,28 @@
+---
+title: "Resume"
+description: "Digital marketing experience, education, analytics skills and certifications."
+---
+
+I’m a digital marketing graduate student at Cal Poly Pomona. My work focuses on social media strategy, email marketing and using campaign data to understand how people respond to content.
+
+[Download my resume (PDF)](resume/Resume.pdf){.btn .btn-primary}
+
+## Marketing experience
+
+**Graduate Marketing Consultant · Wellness Ranch Therapy** | August 2025 – May 2026
+
+- Reviewed digital marketing, fundraising and community outreach in a graduate micro-internship.
+- Combined market research and competitor reviews into recommendations presented to the owners.
+
+## Education
+
+**M.S. Digital Marketing** · Cal Poly Pomona · Expected August 2027
+
+**B.S. Marketing** · California State University, Northridge · May 2023
+
+## Skills and certifications
+
+- **Marketing:** Shopify, SEO, content planning, customer research
+- **Analytics:** Google Analytics, SQL, BigQuery, R, Tableau, Excel
+- **Certifications:** Google Analytics, Excel Pivot Tables, SEMrush SEO, Email Marketing
+- **Languages:** English and intermediate Spanish

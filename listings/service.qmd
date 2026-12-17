@@ -1,0 +1,22 @@
+---
+title: "What does a good rating leave out?"
+categories: [R, Customer research]
+image: ../images/service.svg
+description: "A credit union service review based on 128 survey responses."
+---
+
+## The decision
+
+If I were planning the credit union's next member campaign, would I promote friendly service or promise faster help? The survey gives me more support for one of those messages.
+
+## What I checked
+
+I compared four employee ratings in R and checked who answered the overall experience question. Of 128 respondents, 121 answered it. Of those, 31 chose excellent and 71 chose good. That's **84.3%** positive. Using all 128 would have counted seven blank answers against the team.
+
+Courtesy averaged **4.35 out of 5**. Availability and professionalism both averaged **4.08**. The difference is small, and these scores don't tell me how long someone waited.
+
+## What I'd try
+
+I'd use a message about friendly help and test a callback option at one branch. I'd compare response time and follow-up ratings with a similar branch before promising faster service.
+
+[Explore the R dashboard](../dashboard.qmd) · [View the presentation](../presentation.qmd) · [Course data](https://github.com/jaejungca/case31)

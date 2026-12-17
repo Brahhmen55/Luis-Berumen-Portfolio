@@ -1,0 +1,76 @@
+---
+title: "What does 84.3% leave out?"
+subtitle: "A service decision for credit union managers"
+author: Luis Berumen
+format:
+  revealjs:
+    theme: [simple, slides.scss]
+    slide-number: c/t
+    transition: fade
+    center: true
+    controls: true
+    width: 1200
+    height: 720
+---
+
+## Which promise can we make?
+
+```{r}
+#| include: false
+ratings <- read.csv("data/ratings.csv")
+service <- read.csv("data/service.csv")
+hq <- read.csv("data/groups.csv")
+service_means <- service$mean
+employee_mean <- mean(service_means)
+counts <- ratings$n[1:5]
+positive_pct <- 100 * sum(counts[1:2]) / sum(counts)
+stopifnot(sum(ratings$n)==128, sum(counts)==121, sum(hq$n)==128)
+```
+
+**Friendly service or faster help?**
+
+I compared feedback from 128 members before choosing a message for the next campaign.
+
+::: {.fragment}
+I’d lead with courtesy. We have ratings for it. We don’t have wait times.
+:::
+
+## Who rated the experience?
+
+[102 of 121]{.big}
+
+members who answered rated their experience excellent or good.
+
+```{r}
+#| echo: true
+round(100 * sum(counts[1:2]) / sum(counts), 1)
+```
+
+Seven members left this question blank.
+
+## Courtesy led the four ratings
+
+```{r}
+#| fig-width: 10
+#| fig-height: 3.7
+#| fig-alt: "Courtesy 4.35, helpfulness 4.31, professionalism and availability 4.08 each."
+par(mar=c(4,10,1,1),bg="transparent")
+y <- barplot(rev(service_means),horiz=TRUE,las=1,names.arg=rev(service$item),
+  xlim=c(0,5),col=c("#555750","#555750","#555750","#ff2020"),border=NA,
+  xlab="Average agreement (1 to 5)")
+text(rev(service_means),y,sprintf("%.2f",rev(service_means)),pos=4)
+```
+
+All 128 members rated each item. A small gap is a reason to ask a follow-up question.
+
+## What I’d test next
+
+1. Offer callbacks at one branch.
+2. Track time to first response and member feedback.
+3. Compare changes with a similar branch over the same period.
+
+::: {.fragment}
+**Keep the message about courtesy until we can measure speed.**
+:::
+
+[View the dashboard](dashboard.qmd) · [Source: Case 31](https://github.com/jaejungca/case31) · [Home](index.qmd)

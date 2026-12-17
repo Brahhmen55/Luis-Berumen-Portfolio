@@ -1,0 +1,254 @@
+[
+  {
+    "objectID": "traffic.html",
+    "href": "traffic.html",
+    "title": "Website Traffic",
+    "section": "",
+    "text": "I want to know whether someone who reads a project takes the next step. I count a session once if it opens a project and then visits my résumé. A résumé view indicates interest, but it doesn’t tell me someone applied, contacted me or made a hiring decision.\nMeasurement status: No portfolio sessions have been imported yet. I’ll report results once the site has collected traffic."
+  },
+  {
+    "objectID": "traffic.html#do-visitors-go-from-a-project-to-my-résumé",
+    "href": "traffic.html#do-visitors-go-from-a-project-to-my-résumé",
+    "title": "Website Traffic",
+    "section": "",
+    "text": "I want to know whether someone who reads a project takes the next step. I count a session once if it opens a project and then visits my résumé. A résumé view indicates interest, but it doesn’t tell me someone applied, contacted me or made a hiring decision.\nMeasurement status: No portfolio sessions have been imported yet. I’ll report results once the site has collected traffic."
+  },
+  {
+    "objectID": "traffic.html#how-i-measure-it",
+    "href": "traffic.html#how-i-measure-it",
+    "title": "Website Traffic",
+    "section": "How I measure it",
+    "text": "How I measure it\nThe report uses GA4 page views grouped by anonymous user ID and session ID in BigQuery. A session is assigned to the date of its first recorded page view in the reporting period. Sessions without both IDs are excluded. Direct résumé visits don’t count as project conversions.\nView the query · Browse projects"
+  },
+  {
+    "objectID": "social.html",
+    "href": "social.html",
+    "title": "What happens after a TikTok view?",
+    "section": "",
+    "text": "Digital Marketing / IBM 6100 · Team project"
+  },
+  {
+    "objectID": "social.html#my-role",
+    "href": "social.html#my-role",
+    "title": "What happens after a TikTok view?",
+    "section": "My role",
+    "text": "My role\nI wrote the Insights & Discussion section of our social strategy report. I used the team’s platform comparisons and post reviews to explain what was working for Wellness Ranch Therapy and what made it hard for a viewer to take the next step."
+  },
+  {
+    "objectID": "social.html#the-audience-was-there",
+    "href": "social.html#the-audience-was-there",
+    "title": "What happens after a TikTok view?",
+    "section": "The audience was there",
+    "text": "The audience was there\nIn our 30-day comparison, TikTok had the highest reported engagement rate at 8.6%. The ranch posted just three times there during that window. Instagram had a lower rate but gave people another way to learn about the ranch. The platforms measure activity differently, so I wouldn’t use those percentages alone to decide where to spend."
+  },
+  {
+    "objectID": "social.html#what-id-change",
+    "href": "social.html#what-id-change",
+    "title": "What happens after a TikTok view?",
+    "section": "What I’d change",
+    "text": "What I’d change\nThe strongest posts showed the horses, staff and everyday routines at the ranch. I noticed long gaps between posts and few clear prompts for someone who wanted to get involved.\n\nOne story, two versions\nTikTok: Start with a close-up of Thunder getting ready for the day. Ask, “What goes into caring for a therapy horse?” End with one invitation to follow the story.\nInstagram: Turn the routine into a short carousel explaining care, supplies and the role of a sponsor. Link directly to the sponsorship page.\n\nI’d try this weekly for a month. I’d tag the links by platform and compare completed signups per landing session. Our audit didn’t connect social views to donations, so I can’t say which channel raised more money.\nSee the related email concept → · All marketing work"
+  },
+  {
+    "objectID": "presentation.html#which-promise-can-we-make",
+    "href": "presentation.html#which-promise-can-we-make",
+    "title": "What does 84.3% leave out?",
+    "section": "Which promise can we make?",
+    "text": "Which promise can we make?\nFriendly service or faster help?\nI compared feedback from 128 members before choosing a message for the next campaign.\n\nI’d lead with courtesy. We have ratings for it. We don’t have wait times."
+  },
+  {
+    "objectID": "presentation.html#who-rated-the-experience",
+    "href": "presentation.html#who-rated-the-experience",
+    "title": "What does 84.3% leave out?",
+    "section": "Who rated the experience?",
+    "text": "Who rated the experience?\n102 of 121\nmembers who answered rated their experience excellent or good.\n\nround(100 * sum(counts[1:2]) / sum(counts), 1)\n\n[1] 84.3\n\n\nSeven members left this question blank."
+  },
+  {
+    "objectID": "presentation.html#courtesy-led-the-four-ratings",
+    "href": "presentation.html#courtesy-led-the-four-ratings",
+    "title": "What does 84.3% leave out?",
+    "section": "Courtesy led the four ratings",
+    "text": "Courtesy led the four ratings\n\nAll 128 members rated each item. A small gap is a reason to ask a follow-up question."
+  },
+  {
+    "objectID": "presentation.html#what-id-test-next",
+    "href": "presentation.html#what-id-test-next",
+    "title": "What does 84.3% leave out?",
+    "section": "What I’d test next",
+    "text": "What I’d test next\n\nOffer callbacks at one branch.\nTrack time to first response and member feedback.\nCompare changes with a similar branch over the same period.\n\n\nKeep the message about courtesy until we can measure speed.\n\nView the dashboard · Source: Case 31 · Home"
+  },
+  {
+    "objectID": "listings/store.html",
+    "href": "listings/store.html",
+    "title": "Which shopping actions reach the most users?",
+    "section": "",
+    "text": "I used Google’s public GA4 e-commerce sample in BigQuery to compare shopping actions in December 2020. I counted each user approximately once per event type so repeated views wouldn’t dominate the comparison."
+  },
+  {
+    "objectID": "listings/store.html#what-id-tell-the-merchandising-team",
+    "href": "listings/store.html#what-id-tell-the-merchandising-team",
+    "title": "Which shopping actions reach the most users?",
+    "section": "What I’d tell the merchandising team",
+    "text": "What I’d tell the merchandising team\nAbout 22,931 users viewed a product and 7,109 added something to a cart. I wouldn’t call that a conversion rate. These totals don’t tell me if the same person viewed and added the same item in that order.\nI’d check that sequence by session and item before changing a product page. If people view a product but rarely add it, I’d test putting shipping costs next to the price and compare cart additions per eligible session.\nBigQuery SQL · Nine highest user counts\nThese are sample store events, separate from traffic to this portfolio."
+  },
+  {
+    "objectID": "listings/pipeline.html",
+    "href": "listings/pipeline.html",
+    "title": "Where should Meridian spend its next marketing dollar?",
+    "section": "",
+    "text": "Marketing Analytics / Tableau · Pipeline analysis"
+  },
+  {
+    "objectID": "listings/pipeline.html#the-budget-decision",
+    "href": "listings/pipeline.html#the-budget-decision",
+    "title": "Where should Meridian spend its next marketing dollar?",
+    "section": "The budget decision",
+    "text": "The budget decision\nOutbound sales generated the most deals in the Meridian CloudOps case. Partner referrals had the highest win rate. I’d protect outbound’s reach while testing whether referrals can bring in more customers at a similar cost.\nOpen my interactive Tableau dashboard ↗"
+  },
+  {
+    "objectID": "listings/pipeline.html#why-id-revisit-paid-digital",
+    "href": "listings/pipeline.html#why-id-revisit-paid-digital",
+    "title": "Where should Meridian spend its next marketing dollar?",
+    "section": "Why I’d revisit paid digital",
+    "text": "Why I’d revisit paid digital\nIn my analysis, the paid digital channel had an 11.6% win rate and an average acquisition cost of $6,257. A high number of deals can look good in a pipeline report while still being expensive to close.\nI’d split paid campaigns by product tier before reducing the budget. The paid Enterprise sales cycle was 78 days, compared with 124 days for Enterprise Plus. Comparing both on a short deadline could make the longer cycle look worse than it is."
+  },
+  {
+    "objectID": "listings/pipeline.html#how-id-make-the-call",
+    "href": "listings/pipeline.html#how-id-make-the-call",
+    "title": "Where should Meridian spend its next marketing dollar?",
+    "section": "How I’d make the call",
+    "text": "How I’d make the call\nI’d compare groups of deals opened in the same period, allow time for each tier to close, and check acquisition cost against annual contract value. If referrals keep their lead as volume grows, I’d move another portion of the budget there. These are recommendations from the case, not results from a budget change.\nNext: Shopping behavior in BigQuery →"
+  },
+  {
+    "objectID": "campaign.html",
+    "href": "campaign.html",
+    "title": "From a first visit to a first donation",
+    "section": "",
+    "text": "Digital Marketing / IBM 6010 · Team project"
+  },
+  {
+    "objectID": "campaign.html#give-people-a-reason-to-come-back",
+    "href": "campaign.html#give-people-a-reason-to-come-back",
+    "title": "From a first visit to a first donation",
+    "section": "Give people a reason to come back",
+    "text": "Give people a reason to come back\nSomeone who sees a horse on their feed might want to know more about the animal before deciding to donate. Our team built the Wellness Ranch Therapy campaign around that moment. We proposed introducing two horses, Thunder and Rain, and letting visitors choose whose story they wanted to follow."
+  },
+  {
+    "objectID": "campaign.html#what-happens-after-signup",
+    "href": "campaign.html#what-happens-after-signup",
+    "title": "From a first visit to a first donation",
+    "section": "What happens after signup?",
+    "text": "What happens after signup?\nOur plan gave each email one job. I’d keep the first few focused on the horse someone chose so the request for support makes sense when it arrives.\n\n\n\n\n\n\n\n\nTiming\nMessage\nPurpose\n\n\n\n\nSignup\nWelcome to the Herd\nIntroduce the ranch and deliver the first story.\n\n\nDay 2\nThe Reality of Care\nExplain what feed, veterinary care and hoof care cost.\n\n\nDay 4\nMeet Thunder\nShow how a horse fits into the program.\n\n\nDay 7\nThe Small Ask\nInvite a one-time gift of $5 to $50.\n\n\nAfter a gift\nYou Made Their Day\nThank the donor with a photo and a note.\n\n\nEnd of season\nLook What You Did\nShare an update and invite monthly support."
+  },
+  {
+    "objectID": "campaign.html#how-id-evaluate-it",
+    "href": "campaign.html#how-id-evaluate-it",
+    "title": "From a first visit to a first donation",
+    "section": "How I’d evaluate it",
+    "text": "How I’d evaluate it\nI’d track signups per landing page visit first. Then I’d compare first gifts within 14 days of signup for people who received the series and a group who received the regular welcome email. If more people clicked but gifts stayed flat, I’d check the donation form before rewriting the emails.\nProject credit: Our IBM 6010 team developed the marketing plan and presentation. The visuals are proposed creative from that deck. The report credits AI assistance on the mockups. The results of a live campaign weren’t measured.\nNext: Social media strategy →"
+  },
+  {
+    "objectID": "index.html#work",
+    "href": "index.html#work",
+    "title": "Luis Berumen | Digital Marketing Portfolio",
+    "section": "Selected work",
+    "text": "Selected work\n\n\n\n01 / Email strategy\n\nA welcome series for animal sponsors\nHow our team turned an introduction to a therapy horse into a six-part donor journey.\n\n\n\n\n02 / Social media\n\nWhat happens after a TikTok view?\nI looked at what drew viewers in and where they lost a clear path to the ranch.\n\n\n\n\n03 / Tableau\n\nWhich channels deserve more budget?\nI compared sales volume, win rate and acquisition cost across a B2B pipeline."
+  },
+  {
+    "objectID": "index.html#behind-the-work",
+    "href": "index.html#behind-the-work",
+    "title": "Luis Berumen | Digital Marketing Portfolio",
+    "section": "Behind the work",
+    "text": "Behind the work\nI earned my B.S. in Marketing at Cal State Northridge and am working toward my M.S. in Digital Marketing at Cal Poly Pomona. My projects have given me a chance to work on email campaigns, social media strategy and data analysis in Tableau, SQL and R.\nDigital marketing projects → · Analytics projects → · GitHub ↗"
+  },
+  {
+    "objectID": "listings/service.html",
+    "href": "listings/service.html",
+    "title": "What does a good rating leave out?",
+    "section": "",
+    "text": "If I were planning the credit union’s next member campaign, would I promote friendly service or promise faster help? The survey gives me more support for one of those messages."
+  },
+  {
+    "objectID": "listings/service.html#the-decision",
+    "href": "listings/service.html#the-decision",
+    "title": "What does a good rating leave out?",
+    "section": "",
+    "text": "If I were planning the credit union’s next member campaign, would I promote friendly service or promise faster help? The survey gives me more support for one of those messages."
+  },
+  {
+    "objectID": "listings/service.html#what-i-checked",
+    "href": "listings/service.html#what-i-checked",
+    "title": "What does a good rating leave out?",
+    "section": "What I checked",
+    "text": "What I checked\nI compared four employee ratings in R and checked who answered the overall experience question. Of 128 respondents, 121 answered it. Of those, 31 chose excellent and 71 chose good. That’s 84.3% positive. Using all 128 would have counted seven blank answers against the team.\nCourtesy averaged 4.35 out of 5. Availability and professionalism both averaged 4.08. The difference is small, and these scores don’t tell me how long someone waited."
+  },
+  {
+    "objectID": "listings/service.html#what-id-try",
+    "href": "listings/service.html#what-id-try",
+    "title": "What does a good rating leave out?",
+    "section": "What I’d try",
+    "text": "What I’d try\nI’d use a message about friendly help and test a callback option at one branch. I’d compare response time and follow-up ratings with a similar branch before promising faster service.\nExplore the R dashboard · View the presentation · Course data"
+  },
+  {
+    "objectID": "marketing-analytics.html",
+    "href": "marketing-analytics.html",
+    "title": "Marketing Analytics",
+    "section": "",
+    "text": "I used Tableau to compare sales channels, R to look at customer feedback and BigQuery to see how shoppers interact with a store.\nView the service presentation · Explore website traffic\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhat does a good rating leave out?\n\n\nA credit union service review based on 128 survey responses.\n\n\n\n\n\n\n\n\n\n\n\n\nWhere should Meridian spend its next marketing dollar?\n\n\nComparing deal volume, win rate and customer acquisition cost at Meridian CloudOps.\n\n\n\n\n\n\n\n\n\n\n\n\nWhich shopping actions reach the most users?\n\n\nWhat December event counts can tell a merchandising team about product discovery.\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "I’m a digital marketing graduate student at Cal Poly Pomona. My work focuses on social media strategy, email marketing and using campaign data to understand how people respond to content.\nDownload my resume (PDF)"
+  },
+  {
+    "objectID": "resume.html#marketing-experience",
+    "href": "resume.html#marketing-experience",
+    "title": "Resume",
+    "section": "Marketing experience",
+    "text": "Marketing experience\nGraduate Marketing Consultant · Wellness Ranch Therapy | August 2025 – May 2026\n\nReviewed digital marketing, fundraising and community outreach in a graduate micro-internship.\nCombined market research and competitor reviews into recommendations presented to the owners."
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Resume",
+    "section": "Education",
+    "text": "Education\nM.S. Digital Marketing · Cal Poly Pomona · Expected August 2027\nB.S. Marketing · California State University, Northridge · May 2023"
+  },
+  {
+    "objectID": "resume.html#skills-and-certifications",
+    "href": "resume.html#skills-and-certifications",
+    "title": "Resume",
+    "section": "Skills and certifications",
+    "text": "Skills and certifications\n\nMarketing: Shopify, SEO, content planning, customer research\nAnalytics: Google Analytics, SQL, BigQuery, R, Tableau, Excel\nCertifications: Google Analytics, Excel Pivot Tables, SEMrush SEO, Email Marketing\nLanguages: English and intermediate Spanish"
+  },
+  {
+    "objectID": "strategic-marketing.html",
+    "href": "strategic-marketing.html",
+    "title": "Digital Marketing",
+    "section": "",
+    "text": "Nonprofit campaigns"
+  },
+  {
+    "objectID": "strategic-marketing.html#wellness-ranch-therapy",
+    "href": "strategic-marketing.html#wellness-ranch-therapy",
+    "title": "Digital Marketing",
+    "section": "Wellness Ranch Therapy",
+    "text": "Wellness Ranch Therapy\nI worked with two graduate teams on different parts of the same marketing problem: helping people discover the ranch and giving them a reason to stay involved.\n\n01 / Email and landing page design\nSee the six-message welcome series, from choosing a horse to receiving a seasonal update.\n\n\n02 / Social media strategy\nSee what I learned about posting gaps and how to turn a popular video into a clear invitation to take action.\n\nRetail and e-commerce\nFarm Store / Custom Card Forge"
+  },
+  {
+    "objectID": "strategic-marketing.html#farm",
+    "href": "strategic-marketing.html#farm",
+    "title": "Digital Marketing",
+    "section": "Fresh This Week — Grown at Cal Poly Pomona",
+    "text": "Fresh This Week — Grown at Cal Poly Pomona\nCPP Farm Store / Group project · Campaign concept\nA student might know the Farm Store is on campus and still drive home without stopping. Before taking a detour, I’d want to know what’s available and whether I can pick it up after class.\nMy team mapped the customer journey and worked on a Shopify prototype. Here’s how I’d use that work for a weekly campaign aimed at students commuting to campus.\n\nInstagram post\nStill on campus? See what’s fresh at the CPP Farm Store before you head home. Check this week’s picks and today’s hours, then plan your stop.\nLink text: See this week’s picks\n\nI’d use a photo of one item the store has confirmed is in stock. The link would go straight to the weekly selection with pickup hours above the first product. For local shoppers coming from search, I’d lead with the store location and hours.\nTest: Alternate a product photo and a short pickup walkthrough with the same offer. Tag each link separately. Compare the share of landing sessions that open pickup details, then check confirmed pickups separately. A click alone doesn’t tell me someone visited."
+  },
+  {
+    "objectID": "strategic-marketing.html#cards",
+    "href": "strategic-marketing.html#cards",
+    "title": "Digital Marketing",
+    "section": "Custom Card Forge",
+    "text": "Custom Card Forge\nShopify / Individual storefront prototype\nWhen someone searches for a personalized trading card as a gift, they may not know what a slab is. I used Shopify’s Ride theme for a store with custom cards, sleeves, slabs and binders. I’d separate the main purchase from the accessories.\n\nSearch title: Personalized Trading Cards | Custom Card Forge\nProduct copy: Start with a photo, a name and the stats that make this card yours. Choose your card style first. Want to keep it on display? Add a clear protective case.\nButton: Choose my card style\n\nI’d send gift shoppers to the card builder. Returning collectors could go straight to protection and storage. That keeps someone buying their first card from having to sort through accessories.\nTest: Compare “Choose my card style” with “Shop now.” I’d keep the image and price the same and measure completed configurations per product page session. I’d check cart additions as a second step before changing the rest of the site.\nBoth examples are proposals. The measurement plans describe what I would test after launch."
+  }
+]

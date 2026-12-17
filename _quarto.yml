@@ -1,0 +1,44 @@
+project:
+  type: website
+  output-dir: docs
+  render: ["*.qmd", "listings/*.qmd"]
+  resources: ["data/*.csv", "data/*.sql", "images/*.svg", "images/*.png", "images/headshot.webp", "resume/Resume.pdf"]
+
+website:
+  title: "Luis Berumen"
+  description: "Digital marketing portfolio by Luis Berumen. Email campaigns, social media strategy and Tableau analysis in Southern California."
+  navbar:
+    background: "#080808"
+    foreground: "#f5f5f5"
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Digital Marketing
+        href: strategic-marketing.qmd
+      - text: Marketing Analytics
+        href: marketing-analytics.qmd
+      - text: Resume
+        href: resume.qmd
+      - text: "More"
+        menu:
+          - text: "RevealJS presentation"
+            href: presentation.qmd
+          - text: "Website traffic"
+            href: traffic.qmd
+          - text: "Service dashboard"
+            href: dashboard.qmd
+  page-footer:
+    left: "Luis Berumen · Digital Marketing"
+    right: "[GitHub](https://github.com/Brahhmen55)"
+  # site-url: add your live HTTPS URL here before requesting indexing
+  # google-analytics: add your G- measurement ID here
+
+format:
+  html:
+    theme: [flatly, theme.scss]
+    toc: false
+    code-overflow: wrap
+    lang: en
+execute:
+  echo: false
+  warning: false

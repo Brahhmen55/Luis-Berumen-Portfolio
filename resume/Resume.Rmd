@@ -1,0 +1,37 @@
+---
+name: Luis
+surname: Berumen
+position: "Digital Marketing"
+address: "Southern California"
+github: Brahhmen55
+output: vitae::awesomecv
+---
+
+# Experience
+
+**Sales Lead · POP MART** | December 2025 – Present
+
+- Lead shifts of three to five associates, train new hires and handle customer concerns.
+- Open and close the store, check inventory and investigate differences in stock counts.
+
+**Graduate Marketing Consultant · Wellness Ranch Therapy** | August 2025 – May 2026
+
+- Reviewed digital marketing, fundraising and community outreach in a graduate micro-internship.
+- Combined market research and competitor reviews into recommendations presented to the owners.
+
+**Stock Coordinator · ALDO** | September 2021 – December 2025
+
+- Managed incoming and outgoing merchandise and helped customers find products on the sales floor.
+
+# Education
+
+**M.S. Digital Marketing** · Cal Poly Pomona · Expected August 2027
+
+**B.S. Marketing** · California State University, Northridge · May 2023
+
+# Skills and certifications
+
+- **Marketing:** Shopify, SEO, content planning, customer research
+- **Analytics:** Google Analytics, SQL, BigQuery, R, Tableau, Excel
+- **Certifications:** Google Analytics, Excel Pivot Tables, SEMrush SEO, Email Marketing
+- **Languages:** English and intermediate Spanish

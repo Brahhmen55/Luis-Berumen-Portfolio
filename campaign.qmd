@@ -1,0 +1,35 @@
+---
+title: "From a first visit to a first donation"
+description: "A donor welcome series and landing page concept for Wellness Ranch Therapy."
+---
+
+[Digital Marketing](strategic-marketing.qmd) / IBM 6010 · Team project
+
+## Give people a reason to come back
+
+Someone who sees a horse on their feed might want to know more about the animal before deciding to donate. Our team built the Wellness Ranch Therapy campaign around that moment. We proposed introducing two horses, Thunder and Rain, and letting visitors choose whose story they wanted to follow.
+
+![](images/landing.png){fig-alt="Two views of the proposed landing page, from the opening story to the animal selection" width=100%}
+
+## What happens after signup?
+
+Our plan gave each email one job. I’d keep the first few focused on the horse someone chose so the request for support makes sense when it arrives.
+
+| Timing | Message | Purpose |
+|:--|:--|:--|
+| Signup | Welcome to the Herd | Introduce the ranch and deliver the first story. |
+| Day 2 | The Reality of Care | Explain what feed, veterinary care and hoof care cost. |
+| Day 4 | Meet Thunder | Show how a horse fits into the program. |
+| Day 7 | The Small Ask | Invite a one-time gift of $5 to $50. |
+| After a gift | You Made Their Day | Thank the donor with a photo and a note. |
+| End of season | Look What You Did | Share an update and invite monthly support. |
+
+![](images/email.png){fig-alt="Team mockup of the welcome email and an animal care update" width=100%}
+
+## How I’d evaluate it
+
+I’d track signups per landing page visit first. Then I’d compare first gifts within 14 days of signup for people who received the series and a group who received the regular welcome email. If more people clicked but gifts stayed flat, I’d check the donation form before rewriting the emails.
+
+**Project credit:** Our IBM 6010 team developed the marketing plan and presentation. The visuals are proposed creative from that deck. The report credits AI assistance on the mockups. The results of a live campaign weren’t measured.
+
+[Next: Social media strategy →](social.qmd)

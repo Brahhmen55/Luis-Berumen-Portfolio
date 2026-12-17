@@ -1,0 +1,68 @@
+---
+title: "Luis Berumen | Digital Marketing Portfolio"
+title-block-style: none
+page-layout: full
+description: "Digital marketing work by Luis Berumen, from email campaigns and social media strategy to Tableau sales analysis."
+---
+
+::::: {.folio}
+:::: {.mast}
+::: {.bio}
+[Digital marketing / Southern California]{.eyebrow}
+
+# Luis [Berumen]{.surname}
+
+I want to work in digital marketing in the automotive or gaming industry. I’m interested in how brands build excitement around a new car or game and keep people involved after launch.
+
+I’d like to plan social campaigns and use marketing analytics to see what gets people to book a test drive, add a game to their wishlist or come back for the next release.
+
+[See my work ↓](#work){.btn .btn-primary} [Resume ↗](resume.qmd){.textlink}
+:::
+
+::: {.portrait}
+![](images/headshot.webp){fig-alt="Luis Berumen" width=100%}
+
+[LB / 01]{.stamp}
+:::
+::::
+
+## Selected work {#work}
+
+:::: {.featuregrid}
+::: {.entry .campaign}
+![](images/landing.png){fig-alt="Wellness Ranch donor landing page concept"}
+
+[01 / Email strategy]{.eyebrow}
+
+### [A welcome series for animal sponsors](campaign.qmd)
+
+How our team turned an introduction to a therapy horse into a six-part donor journey.
+:::
+
+::: {.entry .network}
+![](images/insights.png){fig-alt="Ranch social media study"}
+
+[02 / Social media]{.eyebrow}
+
+### [What happens after a TikTok view?](social.qmd)
+
+I looked at what drew viewers in and where they lost a clear path to the ranch.
+:::
+
+::: {.entry .tableau}
+![](images/pipeline.png){fig-alt="Meridian CloudOps Tableau dashboard"}
+
+[03 / Tableau]{.eyebrow}
+
+### [Which channels deserve more budget?](listings/pipeline.qmd)
+
+I compared sales volume, win rate and acquisition cost across a B2B pipeline.
+:::
+::::
+
+## Behind the work
+
+I earned my B.S. in Marketing at Cal State Northridge and am working toward my M.S. in Digital Marketing at Cal Poly Pomona. My projects have given me a chance to work on email campaigns, social media strategy and data analysis in Tableau, SQL and R.
+
+[Digital marketing projects →](strategic-marketing.qmd) · [Analytics projects →](marketing-analytics.qmd) · [GitHub ↗](https://github.com/Brahhmen55)
+:::::

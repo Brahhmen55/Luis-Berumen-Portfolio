@@ -1,0 +1,73 @@
+/*-- scss:defaults --*/
+$body-bg: #f5f5f5;
+$body-color: #080808;
+$primary: #080808;
+$link-color: #a00b0b;
+$font-family-sans-serif: "Helvetica Neue", Arial, sans-serif;
+$border-radius: 0;
+$card-border-radius: 0;
+/*-- scss:rules --*/
+$ink:#080808;
+$paper:#f5f5f5;
+$signal:#ff2020;
+$line:#a0a0a0;
+body {font-size:1.06rem;line-height:1.64}
+p {margin-bottom:1.15em}
+a {text-underline-offset:.2em;text-decoration-thickness:1px}
+a:focus-visible,button:focus-visible {outline:3px solid #d41616;outline-offset:5px}
+.navbar {padding:1rem 3vw;border-bottom:3px solid $signal}
+.navbar-brand {font-weight:900;letter-spacing:-.045em;font-size:1.38rem}
+.navbar-brand::before {content:"";display:inline-block;width:.72em;height:.72em;background:$signal;margin-right:.45em}
+.navbar .nav-link {font-weight:600;font-size:.95rem;color:$paper!important;margin-inline:.35rem}
+.navbar .nav-link:is(.active,:hover) {text-decoration:underline;text-decoration-color:$signal;text-decoration-thickness:3px;text-underline-offset:7px}
+.nav-footer {border-top:1px solid $ink;margin-top:3rem}
+h1,h2,h3,.title {font-weight:850;letter-spacing:-.045em;line-height:1.07;text-wrap:balance}
+h1.title {font-size:clamp(2.35rem,5vw,4.2rem);margin-block:1em .5em}
+h2 {margin-top:2.5rem;border:0;font-size:clamp(1.65rem,3vw,2.4rem)}
+h3 {font-size:1.45rem}
+h3 a {color:$ink;text-decoration:none}
+h3 a:hover {color:#ad1010;text-decoration:underline}
+.eyebrow,.stamp {font:700 .8rem/1.4 "Courier New",monospace;letter-spacing:.085em;text-transform:uppercase}
+.eyebrow:before {content:"";display:inline-block;width:1.7rem;height:.55rem;background:$signal;margin-right:.6rem}
+.btn-primary {background:$ink;border:2px solid $ink;color:$paper!important;font-weight:700;padding:.75rem 1.15rem;border-radius:0}
+.btn-primary:hover {background:$signal;color:$ink!important;border-color:$signal}
+.textlink {font-weight:bold;color:$ink;margin-left:1.2rem}
+.folio {max-width:1210px;margin:auto;padding:0 4vw 3rem}
+.mast {display:grid;grid-template-columns:1.35fr 1fr;gap:7%;align-items:center;padding:clamp(2rem,5vw,5rem) 0;border-bottom:2px solid $ink}
+.bio h1 {text-transform:uppercase;font-family:"Arial Black",Arial,sans-serif;font-size:clamp(3.3rem,8.2vw,7.25rem);font-weight:1000;line-height:.88;letter-spacing:-.078em;margin:.24em 0 .32em}
+.surname {display:block}
+.bio p {max-width:49ch}
+.portrait {position:relative;isolation:isolate;padding:0 9% 7% 0}
+.portrait::before {position:absolute;content:"";inset:10% 0 0 12%;background:$signal;z-index:-1}
+.portrait::after {content:"";position:absolute;right:-2%;top:-3%;width:24%;height:27%;background:radial-gradient($ink 1.6px, transparent 1.7px) 0 0/8px 8px}
+.portrait p,.portrait figure {margin:0}
+.portrait img {filter:grayscale(1) contrast(1.14);width:100%;display:block}
+.stamp {position:absolute;bottom:2%;left:5%;background:$ink;color:white;padding:.65rem 1rem;transform:rotate(-4deg)}
+.folio h2 {font-size:clamp(2rem,4vw,3.25rem);margin:2.5rem 0 1.6rem}
+.featuregrid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.75rem}
+.entry {position:relative;border-bottom:1px solid $line}
+.entry h3 {margin:.6rem 0;font-size:clamp(1.4rem,2vw,1.85rem)}
+.entry h3 a:after {content:"";position:absolute;inset:0}
+.entry p {margin:0 0 1rem;font-size:1rem}
+.entry p:first-child,.vizpreview p {position:relative;aspect-ratio:1.5;overflow:hidden;background:$ink}
+.entry img,.vizpreview img {position:absolute;max-width:none!important;display:block;height:auto;filter:grayscale(100%) contrast(1.08);transition:filter .2s}
+.entry:hover img,.entry:focus-within img,.vizpreview img {filter:none}
+.entry:hover {border-color:$signal}
+.campaign img {width:270%!important;left:-20%;top:-57%}
+.network img {width:475%!important;left:-204%;top:-87%}
+.tableau img,.vizpreview img {width:133%!important;left:-16%;top:-23%}
+.vizpreview p {aspect-ratio:1.92;border:1px solid $line}
+.card {border:1px solid $line;background:white}
+.card-title {font-weight:bold;letter-spacing:-.03em}
+.card-img-top img,.quarto-grid-item img.thumbnail-image {object-fit:cover;object-position:center 18%}
+.sample {padding:1.35rem;background:white;border-left:6px solid $signal;margin:2rem 0}
+.sample p:last-child {margin-bottom:0}
+@media(max-width:800px){
+ .mast,.featuregrid {grid-template-columns:1fr;gap:1.6rem}
+ .portrait {width:85%;max-width:340px;margin:auto}
+ .bio h1 {font-size:clamp(2.45rem,13vw,5rem)}
+ .folio {padding-inline:1vw}
+ .featuregrid {max-width:32rem}
+ .navbar .nav-link {padding-block:.8rem}
+}
+@media(prefers-reduced-motion:reduce){.entry img{transition:none}}

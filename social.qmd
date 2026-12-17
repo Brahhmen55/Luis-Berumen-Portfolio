@@ -1,0 +1,32 @@
+---
+title: "What happens after a TikTok view?"
+description: "A social media audit for Wellness Ranch Therapy and a plan to connect attention to action."
+---
+
+[Digital Marketing](strategic-marketing.qmd) / IBM 6100 · Team project
+
+## My role
+
+I wrote the **Insights & Discussion** section of our social strategy report. I used the team's platform comparisons and post reviews to explain what was working for Wellness Ranch Therapy and what made it hard for a viewer to take the next step.
+
+## The audience was there
+
+In our 30-day comparison, TikTok had the highest reported engagement rate at **8.6%**. The ranch posted just **three times** there during that window. Instagram had a lower rate but gave people another way to learn about the ranch. The platforms measure activity differently, so I wouldn't use those percentages alone to decide where to spend.
+
+![](images/social.png){fig-alt="Team comparison of TikTok, Instagram, Facebook and YouTube over 30 days" width=100%}
+
+## What I’d change
+
+The strongest posts showed the horses, staff and everyday routines at the ranch. I noticed long gaps between posts and few clear prompts for someone who wanted to get involved.
+
+::: {.sample}
+**One story, two versions**
+
+**TikTok:** Start with a close-up of Thunder getting ready for the day. Ask, “What goes into caring for a therapy horse?” End with one invitation to follow the story.
+
+**Instagram:** Turn the routine into a short carousel explaining care, supplies and the role of a sponsor. Link directly to the sponsorship page.
+:::
+
+I’d try this weekly for a month. I’d tag the links by platform and compare completed signups per landing session. Our audit didn’t connect social views to donations, so I can’t say which channel raised more money.
+
+[See the related email concept →](campaign.qmd) · [All marketing work](strategic-marketing.qmd)

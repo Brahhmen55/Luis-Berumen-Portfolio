@@ -1,0 +1,64 @@
+---
+title: Digital Marketing
+description: "Explore donor email strategy, social media, campus outreach and Shopify product copy."
+---
+
+[Nonprofit campaigns]{.eyebrow}
+
+## Wellness Ranch Therapy
+
+I worked with two graduate teams on different parts of the same marketing problem: helping people discover the ranch and giving them a reason to stay involved.
+
+### [01 / Email and landing page design](campaign.qmd)
+
+See the six-message welcome series, from choosing a horse to receiving a seasonal update.
+
+### [02 / Social media strategy](social.qmd)
+
+See what I learned about posting gaps and how to turn a popular video into a clear invitation to take action.
+
+---
+
+[Retail and e-commerce]{.eyebrow}
+
+[Farm Store](#farm) / [Custom Card Forge](#cards)
+
+## Fresh This Week — Grown at Cal Poly Pomona {#farm}
+
+[CPP Farm Store / Group project · Campaign concept]{.eyebrow}
+
+A student might know the Farm Store is on campus and still drive home without stopping. Before taking a detour, I'd want to know what's available and whether I can pick it up after class.
+
+My team mapped the customer journey and worked on a Shopify prototype. Here's how I'd use that work for a weekly campaign aimed at students commuting to campus.
+
+::: {.sample}
+**Instagram post**
+
+Still on campus? See what's fresh at the CPP Farm Store before you head home. Check this week's picks and today's hours, then plan your stop.
+
+**Link text:** See this week's picks
+:::
+
+I'd use a photo of one item the store has confirmed is in stock. The link would go straight to the weekly selection with pickup hours above the first product. For local shoppers coming from search, I'd lead with the store location and hours.
+
+**Test:** Alternate a product photo and a short pickup walkthrough with the same offer. Tag each link separately. Compare the share of landing sessions that open pickup details, then check confirmed pickups separately. A click alone doesn't tell me someone visited.
+
+## Custom Card Forge {#cards}
+
+[Shopify / Individual storefront prototype]{.eyebrow}
+
+When someone searches for a personalized trading card as a gift, they may not know what a slab is. I used Shopify's Ride theme for a store with custom cards, sleeves, slabs and binders. I'd separate the main purchase from the accessories.
+
+::: {.sample}
+**Search title:** Personalized Trading Cards | Custom Card Forge
+
+**Product copy:** Start with a photo, a name and the stats that make this card yours. Choose your card style first. Want to keep it on display? Add a clear protective case.
+
+**Button:** Choose my card style
+:::
+
+I'd send gift shoppers to the card builder. Returning collectors could go straight to protection and storage. That keeps someone buying their first card from having to sort through accessories.
+
+**Test:** Compare “Choose my card style” with “Shop now.” I'd keep the image and price the same and measure completed configurations per product page session. I'd check cart additions as a second step before changing the rest of the site.
+
+Both examples are proposals. The measurement plans describe what I would test after launch.
