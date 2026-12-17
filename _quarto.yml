@@ -30,8 +30,9 @@ website:
   page-footer:
     left: "Luis Berumen · Digital Marketing"
     right: "[GitHub](https://github.com/Brahhmen55)"
-  # site-url: add your live HTTPS URL here before requesting indexing
-  # google-analytics: add your G- measurement ID here
+   
+  site-url: "https://luis-berumen-portfolio.netlify.app/"
+  google-analytics: "G-CPF518FEZ9"
 
 format:
   html:
