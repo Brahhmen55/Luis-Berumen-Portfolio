@@ -3,6 +3,19 @@ title: Website Traffic
 description: "Measuring whether portfolio visitors explore a project and open my résumé."
 ---
 
+Use the date selector to see how people find my portfolio, which pages they visit, and how often they engage.
+
+```{=html}
+<iframe title="Luis Berumen | Portfolio Website Analytics"
+  src="https://datastudio.google.com/embed/reporting/345974a2-6534-4993-9d95-2011e971da1f/page/iXiFG"
+  width="600" height="450"
+  style="display:block;width:100%;height:auto;aspect-ratio:4/3;border:0;"
+  allowfullscreen
+  sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
+```
+
+[Open the full dashboard](https://datastudio.google.com/reporting/345974a2-6534-4993-9d95-2011e971da1f/page/iXiFG){target="_blank" rel="noopener"}
+
 ## Do visitors go from a project to my résumé?
 
 I want to know whether someone who reads a project takes the next step. I count a session once if it opens a project and then visits my résumé. A résumé view indicates interest, but it doesn't tell me someone applied, contacted me or made a hiring decision.
@@ -12,7 +25,7 @@ I want to know whether someone who reads a project takes the next step. I count 
 #| fig-alt: "Daily portfolio sessions and sessions with a project view."
 x <- read.csv("data/traffic.csv")
 if (!nrow(x)) {
-  cat("**Measurement status:** No portfolio sessions have been imported yet. I’ll report results once the site has collected traffic.\n\n")
+  cat("**Measurement status:** The project-to-résumé rate will appear here after the first BigQuery import.\n\n")
 } else {
   x <- x[order(x$day),]
   stopifnot(all(x$sessions >= x$projects),all(x$projects >= x$resume_after),all(x$resume_after >= 0))

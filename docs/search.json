@@ -4,14 +4,14 @@
     "href": "traffic.html",
     "title": "Website Traffic",
     "section": "",
-    "text": "I want to know whether someone who reads a project takes the next step. I count a session once if it opens a project and then visits my résumé. A résumé view indicates interest, but it doesn’t tell me someone applied, contacted me or made a hiring decision.\nMeasurement status: No portfolio sessions have been imported yet. I’ll report results once the site has collected traffic."
+    "text": "Use the date selector to see how people find my portfolio, which pages they visit, and how often they engage.\nOpen the full dashboard"
   },
   {
     "objectID": "traffic.html#do-visitors-go-from-a-project-to-my-résumé",
     "href": "traffic.html#do-visitors-go-from-a-project-to-my-résumé",
     "title": "Website Traffic",
-    "section": "",
-    "text": "I want to know whether someone who reads a project takes the next step. I count a session once if it opens a project and then visits my résumé. A résumé view indicates interest, but it doesn’t tell me someone applied, contacted me or made a hiring decision.\nMeasurement status: No portfolio sessions have been imported yet. I’ll report results once the site has collected traffic."
+    "section": "Do visitors go from a project to my résumé?",
+    "text": "Do visitors go from a project to my résumé?\nI want to know whether someone who reads a project takes the next step. I count a session once if it opens a project and then visits my résumé. A résumé view indicates interest, but it doesn’t tell me someone applied, contacted me or made a hiring decision.\nMeasurement status: The project-to-résumé rate will appear here after the first BigQuery import."
   },
   {
     "objectID": "traffic.html#how-i-measure-it",
